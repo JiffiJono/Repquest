@@ -1,0 +1,37 @@
+---
+description: RepQuest project rules
+globs: ["**/*"]
+---
+
+# Project Rules
+
+## Decision Making
+- Always update ASSUMPTIONS.md when making assumptions or choosing defaults
+- Record technical decisions with rationale
+
+## Code Changes
+- Keep diffs small and safe
+- One concern per change
+- Never skip tests
+- Run `npm run verify` before completing work
+
+## Work Tracking
+- Use Beads for multi-step work
+- Mark issues in-progress before starting
+- Close issues with clear reasons
+
+## Stack Discipline
+- Do not add services beyond those in `.claude/rules/stack.md`
+- Use existing patterns from codebase
+- Check for similar implementations before adding new ones
+
+## Testing
+- Add tests for new business logic
+- Run tests after each meaningful change
+- Fix test failures immediately
+
+## Security
+- Never commit secrets
+- Use env vars for all credentials
+- Server-side validation for all inputs
+- Auth checks on all protected routes

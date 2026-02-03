@@ -1,0 +1,10 @@
+[project]
+name = "repquest"
+version = "0.1.0"
+
+[workflow]
+default_status = "ready"
+statuses = ["ready", "in_progress", "blocked", "done"]
+
+[sync]
+enabled = false

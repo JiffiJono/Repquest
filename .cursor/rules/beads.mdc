@@ -1,0 +1,25 @@
+---
+description: Beads workflow rules
+globs: ["**/*"]
+---
+
+# Beads Rules
+
+## Workflow
+- Check `bd ready` for available work
+- Use `bd update status <id> in_progress` before starting
+- Use `bd close <id> "reason"` when complete
+- Create new issues for discovered work
+
+## Issue Quality
+- One concern per issue
+- Clear, actionable titles
+- Link dependencies
+
+## Status
+- `ready` - Available to work
+- `in_progress` - Currently active
+- `done` - Completed
+- `blocked` - Waiting
+
+See BEADS.md for setup.
